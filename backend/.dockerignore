@@ -1,0 +1,7 @@
+node_modules
+.env
+.git
+logs
+uploads
+npm-debug.log
+*.postman_collection.json
