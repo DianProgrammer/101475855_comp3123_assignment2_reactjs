@@ -1,0 +1,10 @@
+/* Define the style for the title of each page */
+h2 {
+    margin-bottom: 20px;
+}
+
+/* Define the alignment of table content */
+table th,
+table td {
+    vertical-align: middle;
+}
